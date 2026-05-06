@@ -17,7 +17,7 @@ This project is a simple e-commerce style product listing UI inspired by Amazon.
 https://api.freeapi.app/api/v1/public/randomproducts
 
 ## Live Link
-(Add after deployment)
+https://shiikharrr.github.io/Product-listing-/
 
 ## Author
 Shikhar Gupta
